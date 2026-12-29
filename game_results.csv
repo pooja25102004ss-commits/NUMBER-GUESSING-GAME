@@ -1,2 +1,4 @@
 timestamp,difficulty,max_num,secret,attempts,max_attempts,outcome
 2026-12-28 10:48:13,Hard,200,14,8,8,Won
+2026-12-28 10:53:45,Medium,100,9,7,7,Won
+2026-12-28 10:56:05,Hard,200,53,6,8,Won
