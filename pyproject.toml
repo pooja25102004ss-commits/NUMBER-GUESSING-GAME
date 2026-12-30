@@ -9,9 +9,6 @@ description = "Interactive CLI Number Guessing Game with difficulty tiers, CSV p
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
-
-[project.optional-dependencies]
-web = ["fastapi>=0.115", "uvicorn>=0.30"]
 keywords = ["cli", "game", "number-guessing-game", "python"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
